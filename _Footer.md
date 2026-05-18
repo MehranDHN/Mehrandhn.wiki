@@ -1,10 +1,9 @@
 ---
 
-**Built with ❤️ for Persian cultural heritage in the digital age.**
+- [X / Twitter — @Mehrandhn](https://x.com/Mehrandhn)
+- [Telegram — MehranDHNResources](https://t.me/MehranDHNResources)
+- [GitHub — MehranDHN](https://github.com/MehranDHN)
 
-**Connect**  
-- [X @Mehrandhn](https://x.com/Mehrandhn)  
-- [Telegram — MehranDHNResources](https://t.me/MehranDHNResources)  
+---
 
-**Crafted with** Grok (xAI) • Claude (Anthropic) • NotebookLM (Google)
-
+*Built with ❤️ for Persian cultural heritage in the digital age.*
