@@ -20,7 +20,7 @@ Persian GLAM (Galleries, Libraries, Archives, Museums) resources are globally sc
 **The Mission**  
 Transform isolated physical artifacts into connected digital assets using **IIIF**, **RDF/OWL**, and community-driven pipelines.
 
-**Extra Context & Roadmap**  
+**Context & Roadmap**  
 This foundational slide sets the stage for *virtual reunification*. Our 10 repositories directly address this by creating machine-readable bridges between Yale’s Ghassem Ghani collection, OPenn manuscripts, Herzfeld archives, Golestan Palace albums, and the dispersed Houghton Shahnameh folios.  
 **Next milestone**: Full cross-collection SPARQL queries that treat physically separated items as a single unified graph.
 
@@ -34,7 +34,7 @@ This foundational slide sets the stage for *virtual reunification*. Our 10 repos
 - **FAIR** (Findable, Accessible, Interoperable, Reusable) provides the foundation.  
 - **IIIF**, **RDF/OWL**, and **Pipelines** activate the data into **LOUD** (Linked Open Usable Data).
 
-**Extra Context & Roadmap**  
+**Context & Roadmap**  
 While FAIR ensures discoverability, LOUD makes the data *actively usable* by humans and machines alike. Every repository in this portfolio implements this shift: IIIF for visual delivery + RDF/OWL for semantic depth.  
 **Current status**: All projects now publish both IIIF manifests *and* `.ttl` graphs.  
 **Roadmap**: Publish a public SPARQL endpoint for the entire Persian Heritage Super Collection by Q3 2026.
@@ -49,7 +49,7 @@ While FAIR ensures discoverability, LOUD makes the data *actively usable* by hum
 - **Visual Excellence (Human)**: High-resolution, zoomable, annotatable access via IIIF Presentation API 3.  
 - **Cultural Reunification (Mission)**: Ethical, open-access virtual reconstruction of dispersed collections (Qajar documents, Shah Tahmasp folios, etc.).
 
-**Extra Context & Roadmap**  
+**Context & Roadmap**  
 These three pillars are implemented across *all* repositories. The Shahnama-Of-Shah-Tahmsap and AlbumKhaneh projects exemplify the visual + semantic marriage; ghani-persian-kg and HerzfeldDocuments demonstrate deep archival modeling.
 
 ---
@@ -64,7 +64,7 @@ These three pillars are implemented across *all* repositories. The Shahnama-Of-S
 - CIDOC-CRM / mdhn → provenance & events  
 - FHKB → genealogical relationships
 
-**Extra Context & Roadmap**  
+**Context & Roadmap**  
 The custom `mdhn:` ontology (used in nearly every repo) acts as the glue between these international standards and Persian-specific needs. All entities are reconciled against Wikidata where possible, enabling seamless linking to global Linked Open Data clouds.
 
 ---
@@ -79,7 +79,7 @@ The custom `mdhn:` ontology (used in nearly every repo) acts as the glue between
 - Dynamic metadata sidebar fed by controlled vocabularies  
 - Annotations powered by JSON-LD
 
-**Extra Context & Roadmap**  
+**Context & Roadmap**  
 Live demo: [Persian Cultural Heritage Super Collection in Mirador](https://iiif.biblissima.fr/mirador3/?iiif-content=https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json)  
 **Roadmap**: Add annotation server support and Persian UI localization in 2026.
 
@@ -97,7 +97,7 @@ Live demo: [Persian Cultural Heritage Super Collection in Mirador](https://iiif.
 | AlbumKhaneh                   | Photographs        | Internet Archive   | Photo Ontology            | IIIF + Wikidata        |
 | KG4OPennResources             | Manuscripts        | TEI/XML            | TEI Ontology              | RDF/SPARQL             |
 
-**Extra Context & Roadmap**  
+**Context & Roadmap**  
 This table covers the core active tracks. Remaining repositories (IIIFCollection, MLDCH, Orchestrating-DCHD, ArchResources, Khaleghi_Motlagh_Shahname) serve as infrastructure and textual layers.
 
 ---
@@ -109,7 +109,7 @@ This table covers the core active tracks. Remaining repositories (IIIFCollection
 - **Shahnama-Of-Shah-Tahmsap**: Modeling the dispersed Houghton Shahnameh (268 paintings) with OWL 2 and FHKB genealogy.  
 - **AlbumKhaneh**: Semantic linking of Golestan Palace and traveler photo albums via Internet Archive IIIF + Wikidata.
 
-**Extra Context & Roadmap**  
+**Context & Roadmap**  
 Virtual reunification in action — folios and photos that were physically separated for centuries are now viewable side-by-side with full semantic context.
 
 ---
@@ -122,7 +122,7 @@ Virtual reunification in action — folios and photos that were physically separ
 - **HerzfeldDocuments**: Ernst Herzfeld archaeological papers and Persepolis sketches.  
 - **KG4OPennResources**: Direct TEI/XML → RDF pipelines for OPenn Persian/Islamic manuscripts.
 
-**Extra Context & Roadmap**  
+**Context & Roadmap**  
 Includes example TEI/XML snippets and the resulting RDF graph model (Document → Person → Place → Date relationships).
 
 ---
@@ -134,7 +134,7 @@ Includes example TEI/XML snippets and the resulting RDF graph model (Document �
 - **MLDCH** (Multi-Layered Aggregator): Community framework for IIIF super-collections and volunteer governance.  
 - **Orchestrating-DCHD**: Production pipelines using Internet Archive APIs and IIIF 3.0 with Colab notebooks.
 
-**Extra Context & Roadmap**  
+**Context & Roadmap**  
 This layer turns individual repos into a scalable, community-owned ecosystem.
 
 ---
@@ -149,7 +149,7 @@ This layer turns individual repos into a scalable, community-owned ecosystem.
 3. RDF/OWL Conversion (CIDOC-CRM & schema.org)  
 4. SPARQL Availability (.ttl files)
 
-**Extra Context & Roadmap**  
+**Context & Roadmap**  
 This reusable pipeline is documented with Colab notebooks in Orchestrating-DCHD and is being packaged as a GitHub Action for easier community adoption.
 
 ---
@@ -160,7 +160,7 @@ This reusable pipeline is documented with Colab notebooks in Orchestrating-DCHD 
 
 **Pixels (IIIF) + Context (RDF/SPARQL) = Alive**
 
-**Extra Context & Roadmap**  
+**Context & Roadmap**  
 Institutional servers provide high-resolution images; MehranDHN repositories provide the semantic layer. The result is a living digital ecosystem rather than static files.
 
 ---
@@ -192,3 +192,7 @@ The main demo integrates art, architecture, historical photographs, and manuscri
 # Example: Explore Ghani KG
 git clone https://github.com/MehranDHN/ghani-persian-kg.git
 # Load data/rdf/ghani-full.ttl into GraphDB / Oxigraph / Stardog
+
+---
+
+Built with ❤️ for Persian cultural heritage in the digital era.
