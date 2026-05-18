@@ -4,7 +4,7 @@
 
 *A MehranDHN Digital Humanities Portfolio*
 
-![Hero Image - Persian Heritage Network](assets/hero.jpg)  
+![Hero Image - Persian Heritage Network](https://raw.githubusercontent.com/MehranDHN/Mehrandhn/refs/heads/master/assets/hero.jpg)  
 
 This Wiki page presents the complete **slide deck** of the *Illuminating Persian Heritage* presentation as a living, expandable documentation hub for the entire MehranDHN Digital Cultural Heritage ecosystem. Each section mirrors one slide/frame, enriched with additional context, technical details, links to the actual GitHub repositories, and practical next steps.
 
@@ -12,7 +12,7 @@ This Wiki page presents the complete **slide deck** of the *Illuminating Persian
 
 ## 1. Reconstructing Dispersed Heritage
 
-![Slide 2 - Reconstructing Dispersed Heritage](assets/wiki_s1.jpg)
+![Slide 2 - Reconstructing Dispersed Heritage](https://raw.githubusercontent.com/MehranDHN/Mehrandhn/refs/heads/master/assets/wiki_s1.jpg)
 
 **The Problem**  
 Persian GLAM (Galleries, Libraries, Archives, Museums) resources are globally scattered across disparate collections — often locked behind institutional walls, fragmented formats, and limited accessibility.
@@ -28,7 +28,7 @@ This foundational slide sets the stage for *virtual reunification*. Our 10 repos
 
 ## 2. Beyond Storage: The Shift from FAIR to LOUD
 
-![Slide 3 - FAIR to LOUD Bridge Map](assets/wiki_s2.jpg)
+![Slide 3 - FAIR to LOUD Bridge Map](https://raw.githubusercontent.com/MehranDHN/Mehrandhn/refs/heads/master/assets/wiki_s2.jpg)
 
 **The Bridge Map**  
 - **FAIR** (Findable, Accessible, Interoperable, Reusable) provides the foundation.  
@@ -43,7 +43,7 @@ While FAIR ensures discoverability, LOUD makes the data *actively usable* by hum
 
 ## 3. The Core Pillars of the Ecosystem
 
-![Slide 4 - Core Pillars](assets/wiki_s3.jpg)
+![Slide 4 - Core Pillars](https://raw.githubusercontent.com/MehranDHN/Mehrandhn/refs/heads/master/assets/wiki_s3.jpg)
 
 - **Semantic Depth (Machine)**: Rich RDF knowledge graphs aligned with CIDOC-CRM, schema.org, and SPARQL-ready datasets.  
 - **Visual Excellence (Human)**: High-resolution, zoomable, annotatable access via IIIF Presentation API 3.  
@@ -56,7 +56,7 @@ These three pillars are implemented across *all* repositories. The Shahnama-Of-S
 
 ## 4. Anchoring Heritage in Global Data Standards
 
-![Slide 5 - Global Data Standards](assets/wiki_s4.jpg)
+![Slide 5 - Global Data Standards](https://raw.githubusercontent.com/MehranDHN/Mehrandhn/refs/heads/master/assets/wiki_s4.jpg)
 
 - Getty AAT / TGN → art concepts & place names  
 - LCSH → subject headings  
@@ -71,7 +71,7 @@ The custom `mdhn:` ontology (used in nearly every repo) acts as the glue between
 
 ## 5. Visual Excellence: The Mirador 3 Interface
 
-![Slide 6 - Mirador 3 Demo](assets/wiki_s5.jpg)
+![Slide 6 - Mirador 3 Demo](https://raw.githubusercontent.com/MehranDHN/Mehrandhn/refs/heads/master/assets/wiki_s5.jpg)
 
 **Key Features Highlighted**:
 - Deep zoom via IIIF API 3  
@@ -87,7 +87,7 @@ Live demo: [Persian Cultural Heritage Super Collection in Mirador](https://iiif.
 
 ## 6. The Repository Landscape at a Glance
 
-![Slide 7 - Repository Table](assets/wiki_s6.jpg)
+![Slide 7 - Repository Table](https://raw.githubusercontent.com/MehranDHN/Mehrandhn/refs/heads/master/assets/wiki_s6.jpg)
 
 | Project Repository              | Cultural Domain     | Source Format       | Ontological Framework      | Primary Output          |
 |--------------------------------|---------------------|---------------------|----------------------------|-------------------------|
@@ -104,7 +104,7 @@ This table covers the core active tracks. Remaining repositories (IIIFCollection
 
 ## 7. Track 1: Reassembling Visual Heritage
 
-![Slide 8 - Track 1 Visual](assets/wiki_s7.jpg)
+![Slide 8 - Track 1 Visual](https://raw.githubusercontent.com/MehranDHN/Mehrandhn/refs/heads/master/assets/wiki_s7.jpg)
 
 - **Shahnama-Of-Shah-Tahmsap**: Modeling the dispersed Houghton Shahnameh (268 paintings) with OWL 2 and FHKB genealogy.  
 - **AlbumKhaneh**: Semantic linking of Golestan Palace and traveler photo albums via Internet Archive IIIF + Wikidata.
@@ -116,7 +116,7 @@ Virtual reunification in action — folios and photos that were physically separ
 
 ## 8. Track 2: Modeling Archival Documents
 
-![Slide 9 - Track 2 Archival](assets/wiki_s8.jpg)
+![Slide 9 - Track 2 Archival](https://raw.githubusercontent.com/MehranDHN/Mehrandhn/refs/heads/master/assets/wiki_s8.jpg)
 
 - **ghani-persian-kg**: Full KG mirror of the Ghassem Ghani Qajar collection at Yale.  
 - **HerzfeldDocuments**: Ernst Herzfeld archaeological papers and Persepolis sketches.  
@@ -129,7 +129,7 @@ Includes example TEI/XML snippets and the resulting RDF graph model (Document �
 
 ## 9. Track 3: Infrastructure and Orchestration
 
-![Slide 10 - Track 3 Orchestration](assets/wiki_s9.jpg)
+![Slide 10 - Track 3 Orchestration](https://raw.githubusercontent.com/MehranDHN/Mehrandhn/refs/heads/master/assets/wiki_s9.jpg)
 
 - **MLDCH** (Multi-Layered Aggregator): Community framework for IIIF super-collections and volunteer governance.  
 - **Orchestrating-DCHD**: Production pipelines using Internet Archive APIs and IIIF 3.0 with Colab notebooks.
@@ -141,7 +141,7 @@ This layer turns individual repos into a scalable, community-owned ecosystem.
 
 ## 10. The Shared to Shared Data Refinement Pipeline
 
-![Slide 11 - Data Pipeline](assets/wiki_s10.jpg)
+![Slide 11 - Data Pipeline](https://raw.githubusercontent.com/MehranDHN/Mehrandhn/refs/heads/master/assets/wiki_s10.jpg)
 
 **Four-Step Process**:
 1. Scraping & Harvesting (TEI/XML, EAD, images)  
@@ -156,7 +156,7 @@ This reusable pipeline is documented with Colab notebooks in Orchestrating-DCHD 
 
 ## 11. The Virtual Reunification Equation
 
-![Slide 12 - Reunification Equation](assets/wiki_s11.jpg)
+![Slide 12 - Reunification Equation](https://raw.githubusercontent.com/MehranDHN/Mehrandhn/refs/heads/master/assets/wiki_s11.jpg)
 
 **Pixels (IIIF) + Context (RDF/SPARQL) = Alive**
 
@@ -167,7 +167,7 @@ Institutional servers provide high-resolution images; MehranDHN repositories pro
 
 ## 12. A Unified Digital Ecosystem
 
-![Slide 13 - Unified Ecosystem](assets/wiki_s12.jpg)
+![Slide 13 - Unified Ecosystem](https://raw.githubusercontent.com/MehranDHN/Mehrandhn/refs/heads/master/assets/wiki_s12.jpg)
 
 The main demo integrates art, architecture, historical photographs, and manuscripts into a single dynamic, hierarchical IIIF catalog.  
 **Cross-repository querying** example: Trace a Qajar personality across Yale documents (Ghani KG) and Golestan Palace photographs (AlbumKhaneh) in one SPARQL query.
@@ -176,7 +176,7 @@ The main demo integrates art, architecture, historical photographs, and manuscri
 
 ## 13. Bridging Institutions and Open Communities
 
-![Slide 14 - Bridging Communities](assets/wiki_s13.jpg)
+![Slide 14 - Bridging Communities](https://raw.githubusercontent.com/MehranDHN/Mehrandhn/refs/heads/master/assets/wiki_s13.jpg)
 
 - **Researchers**: Complex semantic queries on iconography, chronologies, genealogy.  
 - **Educators & Artists**: Embed Mirador/Universal Viewer directly.  
@@ -186,7 +186,7 @@ The main demo integrates art, architecture, historical photographs, and manuscri
 
 ## 14. Clone, Query, Explore
 
-![Slide 15 - Getting Started](assets/wiki_s14.jpg)
+![Slide 15 - Getting Started](https://raw.githubusercontent.com/MehranDHN/Mehrandhn/refs/heads/master/assets/wiki_s14.jpg)
 
 ```bash
 # Example: Explore Ghani KG
