@@ -192,7 +192,5 @@ The main demo integrates art, architecture, historical photographs, and manuscri
 # Example: Explore Ghani KG
 git clone https://github.com/MehranDHN/ghani-persian-kg.git
 # Load data/rdf/ghani-full.ttl into GraphDB / Oxigraph / Stardog
+```
 
----
-
-Built with ❤️ for Persian cultural heritage in the digital era.
